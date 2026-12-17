@@ -34,9 +34,7 @@ I have 3+ years of experience as a software developer, working remotely, buildin
 ---
 
 ## 🌟 Currently Learning
-- ☁️ Cloud computing with Azure  
-- 🔧 Best practices in RESTful APIs
-- 📦 Containerization with Docker
+- ☁️ Cloud computing with aws
 - 🐧 Improving my Linux skills
 
 ---
